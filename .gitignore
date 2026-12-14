@@ -1,0 +1,25 @@
+# Datos crudos: nunca al repositorio público
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.json
+*.parquet
+*.zip
+*.7z
+*.rar
+
+# Copias sin cifrar y herramientas locales
+*sin-cifrar*
+*_original*
+borradores/
+cifrar-reporte.html
+generador/
+*.py
+*.ipynb
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
